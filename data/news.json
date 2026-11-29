@@ -1,61 +1,79 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "#...#",
+      "##...",
       "#....",
       ".....",
       ".....",
-      "....."
+      "....#"
     ],
     "answers": [
-      "HEN",
-      "HORDE",
-      "EVADE",
-      "NAMED",
-      "OVAL",
-      "LADS",
-      "DRAMA",
-      "DAD",
-      "ADDED",
-      "DEEDS"
+      "WAR",
+      "WOMAN",
+      "ALERT",
+      "REST",
+      "POLE",
+      "POPE",
+      "COMES",
+      "CAB",
+      "APART",
+      "BENT"
     ],
     "clues": [
-      "The egg-laying bird in a farmyard",
-      "A huge crowd moving together",
-      "Avoid being caught or answering",
-      "Given a particular title or identity",
-      "An egg-like shape",
-      "The boys off on a night out",
-      "A TV series full of conflict",
-      "The Guardian headline: Jørgen Strand Larsen: ‘____ and I have been best mates since I was a kid – that’s not going to change’",
-      "Put one more onto the pile",
-      "Actions that speak louder than words"
+      "When diplomacy has run out of words",
+      "Sky News headline: “_____, 21, dies in crash after police pursuit”",
+      "The Guardian headline: “‘You’re constantly on _____’: keeping Ukraine’s trains running under threat of drone attacks”",
+      "What your body wants after a marathon",
+      "A very long thing to hold",
+      "The white-clad Vatican leader",
+      "BBC News headline: “Coming off the pill: Why it's no longer the automatic choice when it _____ to contraception”",
+      "A trip you can hail",
+      "Al Jazeera headline: “Sudan’s disappeared: Displacement and detentions tear families _____”",
+      "Not quite straight"
     ],
     "hints": [
-      "A female chicken.",
-      "A large unruly mass of people.",
-      "Escape through clever manoeuvring.",
-      "What parents did when choosing a baby's first name.",
-      "A stretched circle.",
-      "Informal British plural for young men.",
-      "Also a play intended for the stage.",
-      "A male parent.",
-      "Increased a total in the past.",
-      "Plural of an act or legal property document."
-    ],
-    "sources": [
-      {
-        "title": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
-        "url": "https://www.theguardian.com/football/2026/nov/28/jorgen-strand-larsen-cancer-crystal-place-father-norway",
-        "published": "2026-11-28T12:15:28+00:00",
-        "source": "The Guardian"
-      }
+      "Armed conflict between sides.",
+      "An adult female person.",
+      "A warning or being watchful.",
+      "A break from activity.",
+      "A long, slender rod.",
+      "Head of the Roman Catholic Church.",
+      "Opposite of goes.",
+      "A taxi.",
+      "Separated by some distance.",
+      "Curved or angled."
     ],
     "title": "In the News",
-    "description": "1 verified headline answer built into today’s crossword",
-    "method": "headline-first"
+    "description": "4 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "Woman, 21, dies in crash after police pursuit",
+        "url": "https://news.sky.com/story/woman-21-dies-after-crash-following-police-pursuit-in-staffordshire-13615286",
+        "published": "2026-11-28T00:01:00+00:00",
+        "source": "Sky News"
+      },
+      {
+        "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
+        "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+        "published": "2026-11-29T13:14:03+00:00",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+        "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-29T00:06:11+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
+        "url": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks",
+        "published": "2026-11-29T06:00:04+00:00",
+        "source": "The Guardian"
+      }
+    ]
   }
 }
