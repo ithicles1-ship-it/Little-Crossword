@@ -1,79 +1,61 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "##...",
-      "#....",
+      "...##",
+      "....#",
       ".....",
       ".....",
-      "....#"
+      "....."
     ],
     "answers": [
-      "WAR",
-      "WOMAN",
-      "ALERT",
-      "REST",
-      "POLE",
-      "POPE",
-      "COMES",
-      "CAB",
-      "APART",
-      "BENT"
+      "CAR",
+      "CRUSH",
+      "AORTA",
+      "RAGES",
+      "ROAM",
+      "MEET",
+      "URGES",
+      "SLY",
+      "STEEL",
+      "HASTY"
     ],
     "clues": [
-      "When diplomacy has run out of words",
-      "Sky News headline: “_____, 21, dies in crash after police pursuit”",
-      "The Guardian headline: “‘You’re constantly on _____’: keeping Ukraine’s trains running under threat of drone attacks”",
-      "What your body wants after a marathon",
-      "A very long thing to hold",
-      "The white-clad Vatican leader",
-      "BBC News headline: “Coming off the pill: Why it's no longer the automatic choice when it _____ to contraception”",
-      "A trip you can hail",
-      "Al Jazeera headline: “Sudan’s disappeared: Displacement and detentions tear families _____”",
-      "Not quite straight"
+      "What you might park on a driveway",
+      "The secret someone you fancy",
+      "The largest artery in your body",
+      "Storms around in a furious temper",
+      "Wander without a fixed destination",
+      "BBC News headline: BBC Sound of 2027: ____ your new favourite artists",
+      "Strongly encourages someone to act",
+      "Clever in a sneaky way",
+      "Material of a modern skyscraper's frame",
+      "Made without enough thought"
     ],
     "hints": [
-      "Armed conflict between sides.",
-      "An adult female person.",
-      "A warning or being watchful.",
-      "A break from activity.",
-      "A long, slender rod.",
-      "Head of the Roman Catholic Church.",
-      "Opposite of goes.",
-      "A taxi.",
-      "Separated by some distance.",
-      "Curved or angled."
+      "A four-wheeled road vehicle.",
+      "Also means to squash or flatten.",
+      "Carries blood away from the heart.",
+      "Burns or fights angrily, in the third person.",
+      "Explore freely.",
+      "What two friends arrange for a coffee.",
+      "Third-person form of pressing or persuading.",
+      "Cunning and secretive.",
+      "Strong metal made chiefly from iron.",
+      "A hurried decision might be described this way."
     ],
-    "title": "In the News",
-    "description": "4 headline-matched clues; a news-first grid was unavailable",
-    "method": "matched-existing-fallback",
     "sources": [
       {
-        "title": "Woman, 21, dies in crash after police pursuit",
-        "url": "https://news.sky.com/story/woman-21-dies-after-crash-following-police-pursuit-in-staffordshire-13615286",
-        "published": "2026-11-28T00:01:00+00:00",
-        "source": "Sky News"
-      },
-      {
-        "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
-        "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
-        "published": "2026-11-29T13:14:03+00:00",
-        "source": "Al Jazeera"
-      },
-      {
-        "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
-        "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-29T00:06:11+00:00",
+        "title": "BBC Sound of 2027: Meet your new favourite artists",
+        "url": "https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-30T09:29:47+00:00",
         "source": "BBC News"
-      },
-      {
-        "title": "‘You’re constantly on alert’: keeping Ukraine’s trains running under threat of drone attacks",
-        "url": "https://www.theguardian.com/world/2026/nov/29/keeping-ukraine-trains-running-threat-drone-attacks",
-        "published": "2026-11-29T06:00:04+00:00",
-        "source": "The Guardian"
       }
-    ]
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
   }
 }
