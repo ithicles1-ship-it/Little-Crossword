@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-01",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "#....",
+      "#....",
+      ".....",
+      ".....",
+      "....."
+    ],
+    "answers": [
+      "PEST",
+      "PHASE",
+      "EAGER",
+      "STARS",
+      "TENSE",
+      "HATE",
+      "PAGAN",
+      "PUT",
+      "USERS",
+      "TERSE"
+    ],
+    "clues": [
+      "A nuisance that just won't go away",
+      "One stage of a longer process",
+      "Can't wait to get started",
+      "BBC News headline: Fashion Awards 2026: ____ on the red carpet in pictures",
+      "Nervously unable to relax",
+      "The opposite of love",
+      "Following a religion outside the major world faiths",
+      "Place something where it belongs",
+      "People operating a website or app",
+      "Brief to the point of sounding abrupt"
+    ],
+    "hints": [
+      "Also an unwanted insect in the garden.",
+      "The Moon has different ones.",
+      "Keen and enthusiastic.",
+      "Suns seen from very far away.",
+      "Also a grammatical verb form.",
+      "A very strong dislike.",
+      "An adjective linked to pre-Christian traditions.",
+      "You might do this with a book on a shelf.",
+      "Plural of someone who uses a service.",
+      "Using very few words."
+    ],
+    "sources": [
+      {
+        "title": "Fashion Awards 2026: Stars on the red carpet in pictures",
+        "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-30T21:47:33+00:00",
+        "source": "BBC News"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}

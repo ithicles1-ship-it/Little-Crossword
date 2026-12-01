@@ -1,56 +1,56 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "...##",
-      "....#",
+      "#....",
+      "#....",
       ".....",
       ".....",
       "....."
     ],
     "answers": [
-      "CAR",
-      "CRUSH",
-      "AORTA",
-      "RAGES",
-      "ROAM",
-      "MEET",
-      "URGES",
-      "SLY",
-      "STEEL",
-      "HASTY"
+      "PEST",
+      "PHASE",
+      "EAGER",
+      "STARS",
+      "TENSE",
+      "HATE",
+      "PAGAN",
+      "PUT",
+      "USERS",
+      "TERSE"
     ],
     "clues": [
-      "What you might park on a driveway",
-      "The secret someone you fancy",
-      "The largest artery in your body",
-      "Storms around in a furious temper",
-      "Wander without a fixed destination",
-      "BBC News headline: BBC Sound of 2027: ____ your new favourite artists",
-      "Strongly encourages someone to act",
-      "Clever in a sneaky way",
-      "Material of a modern skyscraper's frame",
-      "Made without enough thought"
+      "A nuisance that just won't go away",
+      "One stage of a longer process",
+      "Can't wait to get started",
+      "BBC News headline: Fashion Awards 2026: ____ on the red carpet in pictures",
+      "Nervously unable to relax",
+      "The opposite of love",
+      "Following a religion outside the major world faiths",
+      "Place something where it belongs",
+      "People operating a website or app",
+      "Brief to the point of sounding abrupt"
     ],
     "hints": [
-      "A four-wheeled road vehicle.",
-      "Also means to squash or flatten.",
-      "Carries blood away from the heart.",
-      "Burns or fights angrily, in the third person.",
-      "Explore freely.",
-      "What two friends arrange for a coffee.",
-      "Third-person form of pressing or persuading.",
-      "Cunning and secretive.",
-      "Strong metal made chiefly from iron.",
-      "A hurried decision might be described this way."
+      "Also an unwanted insect in the garden.",
+      "The Moon has different ones.",
+      "Keen and enthusiastic.",
+      "Suns seen from very far away.",
+      "Also a grammatical verb form.",
+      "A very strong dislike.",
+      "An adjective linked to pre-Christian traditions.",
+      "You might do this with a book on a shelf.",
+      "Plural of someone who uses a service.",
+      "Using very few words."
     ],
     "sources": [
       {
-        "title": "BBC Sound of 2027: Meet your new favourite artists",
-        "url": "https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-30T09:29:47+00:00",
+        "title": "Fashion Awards 2026: Stars on the red carpet in pictures",
+        "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-30T21:47:33+00:00",
         "source": "BBC News"
       }
     ],
