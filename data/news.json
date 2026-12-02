@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "#....",
-      "#....",
+      "....#",
       ".....",
       ".....",
-      "....."
+      ".....",
+      "##..."
     ],
     "answers": [
-      "PEST",
-      "PHASE",
-      "EAGER",
-      "STARS",
-      "TENSE",
-      "HATE",
-      "PAGAN",
-      "PUT",
-      "USERS",
-      "TERSE"
+      "FLAG",
+      "FOAL",
+      "LIME",
+      "ALIAS",
+      "GENRE",
+      "OILED",
+      "DONE",
+      "AMINO",
+      "LEARN",
+      "SEE"
     ],
     "clues": [
-      "A nuisance that just won't go away",
-      "One stage of a longer process",
-      "Can't wait to get started",
-      "BBC News headline: Fashion Awards 2026: ____ on the red carpet in pictures",
-      "Nervously unable to relax",
-      "The opposite of love",
-      "Following a religion outside the major world faiths",
-      "Place something where it belongs",
-      "People operating a website or app",
-      "Brief to the point of sounding abrupt"
+      "What might fly above a castle or a country",
+      "A horse in its first year",
+      "Citrus fruit you might squeeze into a mojito",
+      "A false name used to hide an identity",
+      "The category a film or book belongs to",
+      "Made slippery before a machine starts",
+      "Finished, with nothing left to do",
+      "A type of acid that's a building block of proteins",
+      "Pick up a skill through practice",
+      "The Guardian headline: You Can ____ Everything and The Invite lead early charge to the Oscars"
     ],
     "hints": [
-      "Also an unwanted insect in the garden.",
-      "The Moon has different ones.",
-      "Keen and enthusiastic.",
-      "Suns seen from very far away.",
-      "Also a grammatical verb form.",
-      "A very strong dislike.",
-      "An adjective linked to pre-Christian traditions.",
-      "You might do this with a book on a shelf.",
-      "Plural of someone who uses a service.",
-      "Using very few words."
+      "A fabric symbol raised on a pole.",
+      "A very young horse.",
+      "A sour, usually green fruit.",
+      "An alternative identity.",
+      "Horror, comedy or romance, for example.",
+      "Lubricated with a greasy liquid.",
+      "Completed.",
+      "A five-letter prefix in biochemistry.",
+      "What you do when knowledge sticks.",
+      "The opposite of being blind."
     ],
     "sources": [
       {
-        "title": "Fashion Awards 2026: Stars on the red carpet in pictures",
-        "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-30T21:47:33+00:00",
-        "source": "BBC News"
+        "title": "You Can See Everything and The Invite lead early charge to the Oscars",
+        "url": "https://www.theguardian.com/film/2026/dec/01/gotham-awards-oscar-contenders",
+        "published": "2026-12-01T20:00:42+00:00",
+        "source": "The Guardian"
       }
     ],
     "title": "In the News",
