@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-03",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "#....",
+      ".....",
+      ".....",
+      "....#",
+      "...##"
+    ],
+    "answers": [
+      "SOLE",
+      "SPACE",
+      "ORBIT",
+      "LEAD",
+      "EEL",
+      "SPREE",
+      "SCAN",
+      "CABAL",
+      "ACID",
+      "NET"
+    ],
+    "clues": [
+      "The bottom of a shoe or foot",
+      "BBC World headline: China tested a new ____-based weapon, Pentagon says",
+      "The path Earth follows around the Sun",
+      "What a detective hopes to follow",
+      "A fish that almost looks like a snake",
+      "An enthusiastic bout of shopping",
+      "Look over quickly for a familiar face",
+      "A secretive group plotting together",
+      "A substance with a low pH",
+      "What catches a fish or a football"
+    ],
+    "hints": [
+      "Also a flat fish.",
+      "Also an empty area between objects.",
+      "A repeating route around a larger body.",
+      "Also the person at the front of a group.",
+      "Long, slender and slippery.",
+      "Often comes after 'shopping'.",
+      "Also what a medical imaging machine can do.",
+      "A small clique working behind the scenes.",
+      "Lemon juice is an example.",
+      "A mesh trap or goal backing."
+    ],
+    "sources": [
+      {
+        "title": "China tested a new space-based weapon, Pentagon says",
+        "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-02T11:10:28+00:00",
+        "source": "BBC World"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}
