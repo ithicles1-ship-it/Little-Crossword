@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "#....",
-      ".....",
-      ".....",
       "....#",
-      "...##"
+      "....#",
+      ".....",
+      ".....",
+      "##..."
     ],
     "answers": [
-      "SOLE",
-      "SPACE",
-      "ORBIT",
-      "LEAD",
-      "EEL",
-      "SPREE",
-      "SCAN",
-      "CABAL",
-      "ACID",
-      "NET"
+      "ROAD",
+      "RIFT",
+      "ODOR",
+      "ALOUD",
+      "DELTA",
+      "IDLE",
+      "FOOLS",
+      "SHY",
+      "TRUTH",
+      "DAY"
     ],
     "clues": [
-      "The bottom of a shoe or foot",
-      "BBC World headline: China tested a new ____-based weapon, Pentagon says",
-      "The path Earth follows around the Sun",
-      "What a detective hopes to follow",
-      "A fish that almost looks like a snake",
-      "An enthusiastic bout of shopping",
-      "Look over quickly for a familiar face",
-      "A secretive group plotting together",
-      "A substance with a low pH",
-      "What catches a fish or a football"
+      "Where cars travel between towns",
+      "A serious split between former friends",
+      "A smell, especially an unpleasant one",
+      "Spoken so others can hear",
+      "Greek letter shaped like a triangle",
+      "Not in use, like a parked engine",
+      "The Guardian headline: Only ____ and Horses actor David Jason denies online claims of sexual misconduct",
+      "Quiet around unfamiliar people",
+      "What remains when the lies are gone",
+      "The time between one midnight and the next"
     ],
     "hints": [
-      "Also a flat fish.",
-      "Also an empty area between objects.",
-      "A repeating route around a larger body.",
-      "Also the person at the front of a group.",
-      "Long, slender and slippery.",
-      "Often comes after 'shopping'.",
-      "Also what a medical imaging machine can do.",
-      "A small clique working behind the scenes.",
-      "Lemon juice is an example.",
-      "A mesh trap or goal backing."
+      "A route with a surface for vehicles.",
+      "A crack in a relationship.",
+      "American spelling of odour.",
+      "Not silently or just in your head.",
+      "Also a river mouth divided into channels.",
+      "Having nothing to do.",
+      "Plural of a silly person.",
+      "Reserved or timid in company.",
+      "The opposite of a falsehood.",
+      "A full twenty-four hours."
     ],
     "sources": [
       {
-        "title": "China tested a new space-based weapon, Pentagon says",
-        "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-02T11:10:28+00:00",
-        "source": "BBC World"
+        "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
+        "published": "2026-12-03T22:35:21+00:00",
+        "source": "The Guardian"
       }
     ],
     "title": "In the News",

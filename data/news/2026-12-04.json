@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-04",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "....#",
+      "....#",
+      ".....",
+      ".....",
+      "##..."
+    ],
+    "answers": [
+      "ROAD",
+      "RIFT",
+      "ODOR",
+      "ALOUD",
+      "DELTA",
+      "IDLE",
+      "FOOLS",
+      "SHY",
+      "TRUTH",
+      "DAY"
+    ],
+    "clues": [
+      "Where cars travel between towns",
+      "A serious split between former friends",
+      "A smell, especially an unpleasant one",
+      "Spoken so others can hear",
+      "Greek letter shaped like a triangle",
+      "Not in use, like a parked engine",
+      "The Guardian headline: Only ____ and Horses actor David Jason denies online claims of sexual misconduct",
+      "Quiet around unfamiliar people",
+      "What remains when the lies are gone",
+      "The time between one midnight and the next"
+    ],
+    "hints": [
+      "A route with a surface for vehicles.",
+      "A crack in a relationship.",
+      "American spelling of odour.",
+      "Not silently or just in your head.",
+      "Also a river mouth divided into channels.",
+      "Having nothing to do.",
+      "Plural of a silly person.",
+      "Reserved or timid in company.",
+      "The opposite of a falsehood.",
+      "A full twenty-four hours."
+    ],
+    "sources": [
+      {
+        "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
+        "published": "2026-12-03T22:35:21+00:00",
+        "source": "The Guardian"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}
