@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-05",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "##...",
+      ".....",
+      ".....",
+      ".....",
+      "...##"
+    ],
+    "answers": [
+      "SUN",
+      "SPRAY",
+      "USER",
+      "NEST",
+      "LAPSE",
+      "LACK",
+      "ACHE",
+      "ACRES",
+      "CHART",
+      "KEY"
+    ],
+    "clues": [
+      "The star that gives Earth daylight",
+      "Mist from a crashing wave",
+      "Someone operating a computer or app",
+      "A bird's home for its eggs",
+      "A momentary slip in concentration",
+      "Be without enough of something",
+      "A lingering dull pain",
+      "Units used to measure farmland",
+      "A visual way to show rising sales",
+      "BBC World headline: Watch: ____ moments from Jensen Huang’s first public US Senate hearing"
+    ],
+    "hints": [
+      "The centre of our solar system.",
+      "Also a fine jet of paint or perfume.",
+      "A person who uses a service.",
+      "Built out of twigs and other material.",
+      "A temporary failure of memory or judgement.",
+      "An absence or shortage.",
+      "What a sore back might do.",
+      "Plural of a large land-area measure.",
+      "Also a navigator's map.",
+      "Also a computer button."
+    ],
+    "sources": [
+      {
+        "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+        "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-03T17:17:29+00:00",
+        "source": "BBC World"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}

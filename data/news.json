@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "....#",
-      "....#",
+      "##...",
       ".....",
       ".....",
-      "##..."
+      ".....",
+      "...##"
     ],
     "answers": [
-      "ROAD",
-      "RIFT",
-      "ODOR",
-      "ALOUD",
-      "DELTA",
-      "IDLE",
-      "FOOLS",
-      "SHY",
-      "TRUTH",
-      "DAY"
+      "SUN",
+      "SPRAY",
+      "USER",
+      "NEST",
+      "LAPSE",
+      "LACK",
+      "ACHE",
+      "ACRES",
+      "CHART",
+      "KEY"
     ],
     "clues": [
-      "Where cars travel between towns",
-      "A serious split between former friends",
-      "A smell, especially an unpleasant one",
-      "Spoken so others can hear",
-      "Greek letter shaped like a triangle",
-      "Not in use, like a parked engine",
-      "The Guardian headline: Only ____ and Horses actor David Jason denies online claims of sexual misconduct",
-      "Quiet around unfamiliar people",
-      "What remains when the lies are gone",
-      "The time between one midnight and the next"
+      "The star that gives Earth daylight",
+      "Mist from a crashing wave",
+      "Someone operating a computer or app",
+      "A bird's home for its eggs",
+      "A momentary slip in concentration",
+      "Be without enough of something",
+      "A lingering dull pain",
+      "Units used to measure farmland",
+      "A visual way to show rising sales",
+      "BBC World headline: Watch: ____ moments from Jensen Huang’s first public US Senate hearing"
     ],
     "hints": [
-      "A route with a surface for vehicles.",
-      "A crack in a relationship.",
-      "American spelling of odour.",
-      "Not silently or just in your head.",
-      "Also a river mouth divided into channels.",
-      "Having nothing to do.",
-      "Plural of a silly person.",
-      "Reserved or timid in company.",
-      "The opposite of a falsehood.",
-      "A full twenty-four hours."
+      "The centre of our solar system.",
+      "Also a fine jet of paint or perfume.",
+      "A person who uses a service.",
+      "Built out of twigs and other material.",
+      "A temporary failure of memory or judgement.",
+      "An absence or shortage.",
+      "What a sore back might do.",
+      "Plural of a large land-area measure.",
+      "Also a navigator's map.",
+      "Also a computer button."
     ],
     "sources": [
       {
-        "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
-        "published": "2026-12-03T22:35:21+00:00",
-        "source": "The Guardian"
+        "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+        "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-03T17:17:29+00:00",
+        "source": "BBC World"
       }
     ],
     "title": "In the News",
