@@ -1,61 +1,73 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
       "##...",
+      "#....",
       ".....",
       ".....",
-      ".....",
-      "...##"
+      "....#"
     ],
     "answers": [
-      "SUN",
-      "SPRAY",
-      "USER",
-      "NEST",
-      "LAPSE",
-      "LACK",
-      "ACHE",
-      "ACRES",
-      "CHART",
-      "KEY"
+      "SAD",
+      "SANTA",
+      "ANGER",
+      "DEED",
+      "LANE",
+      "LACE",
+      "RANGE",
+      "RAY",
+      "ACTED",
+      "YEAR"
     ],
     "clues": [
-      "The star that gives Earth daylight",
-      "Mist from a crashing wave",
-      "Someone operating a computer or app",
-      "A bird's home for its eggs",
-      "A momentary slip in concentration",
-      "Be without enough of something",
-      "A lingering dull pain",
-      "Units used to measure farmland",
-      "A visual way to show rising sales",
-      "BBC World headline: Watch: ____ moments from Jensen Huang’s first public US Senate hearing"
+      "How a goodbye can feel",
+      "BBC News in the news: A very busy visitor on Christmas Eve",
+      "The Guardian headline: “…res multiply, so does the people’s _____. The rebellion I witnessed is just the sta…”",
+      "An action worth remembering",
+      "A quieter route between the fields",
+      "Finishing touch for a formal dress",
+      "From the lowest to the highest",
+      "A little line of sunshine",
+      "Played a part, perhaps",
+      "Al Jazeera headline: “Australia remembers Bondi shooting victims, almost one _____ on”"
     ],
     "hints": [
-      "The centre of our solar system.",
-      "Also a fine jet of paint or perfume.",
-      "A person who uses a service.",
-      "Built out of twigs and other material.",
-      "A temporary failure of memory or judgement.",
-      "An absence or shortage.",
-      "What a sore back might do.",
-      "Plural of a large land-area measure.",
-      "Also a navigator's map.",
-      "Also a computer button."
-    ],
-    "sources": [
-      {
-        "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-        "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-03T17:17:29+00:00",
-        "source": "BBC World"
-      }
+      "Unhappy.",
+      "Father Christmas.",
+      "A strong feeling of irritation.",
+      "Something done, good or bad.",
+      "A narrow road or track.",
+      "Decorative delicate fabric or a shoe fastening.",
+      "The span between extremes.",
+      "A beam of light.",
+      "It's what performers do on stage.",
+      "Period of 365 or 366 days."
     ],
     "title": "In the News",
-    "description": "1 verified headline answer built into today’s crossword",
-    "method": "headline-first"
+    "description": "3 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start | John Harris",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+        "published": "2026-12-06T06:00:48+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "The Christmas couple spreading joy to others as they remember their own loss",
+        "url": "https://www.bbc.co.uk/news/articles/cqp837k2n85xo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05T07:20:30+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Australia remembers Bondi shooting victims, almost one year on",
+        "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
+        "published": "2026-12-06T13:02:54+00:00",
+        "source": "Al Jazeera"
+      }
+    ]
   }
 }
