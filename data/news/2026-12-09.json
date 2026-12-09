@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-09",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "#....",
+      ".....",
+      ".....",
+      ".....",
+      "#...#"
+    ],
+    "answers": [
+      "SALE",
+      "STRAW",
+      "AROMA",
+      "LASER",
+      "EYES",
+      "STRAY",
+      "SAG",
+      "AROSE",
+      "GAMES",
+      "WAR"
+    ],
+    "clues": [
+      "An event when prices are reduced",
+      "What might let you sip a milkshake",
+      "The lovely smell of fresh coffee",
+      "A concentrated beam of light",
+      "The organs that let you see",
+      "An animal wandering without an owner",
+      "Droop in the middle under the weight",
+      "Came up or emerged",
+      "NPR headline: The best ____ of 2026, picked by NPR's staff",
+      "Fighting between nations or armies"
+    ],
+    "hints": [
+      "The shop's discount promotion.",
+      "Also dried stalks used as farm bedding.",
+      "A pleasant scent.",
+      "Used in scanners and some medical procedures.",
+      "You have two of them on your face.",
+      "A lost pet, or one that has gone off course.",
+      "What an old mattress might do.",
+      "Past tense of arise.",
+      "Plural of a pastime or competition.",
+      "The opposite of peace."
+    ],
+    "sources": [
+      {
+        "title": "The best games of 2026, picked by NPR's staff",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+        "published": "2026-12-09T10:00:00+00:00",
+        "source": "NPR"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}

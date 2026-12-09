@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "##...",
+      "#....",
       ".....",
       ".....",
       ".....",
-      "...##"
+      "#...#"
     ],
     "answers": [
-      "LET",
-      "LATEX",
-      "EVEN",
-      "TENT",
-      "SLAVE",
-      "SEEM",
-      "LAVA",
-      "EATEN",
-      "EVENT",
-      "MAX"
+      "SALE",
+      "STRAW",
+      "AROMA",
+      "LASER",
+      "EYES",
+      "STRAY",
+      "SAG",
+      "AROSE",
+      "GAMES",
+      "WAR"
     ],
     "clues": [
-      "Give permission to go ahead",
-      "Stretchy material in some medical gloves",
-      "Level, without bumps or dips",
-      "Portable shelter on a campsite",
-      "Someone held in forced servitude",
-      "Give the impression of being something",
-      "Molten rock flowing from a volcano",
-      "Already consumed at dinner",
-      "An occasion worth putting in the diary",
-      "The Guardian headline: …liamentarians can’t exempt themselves | ____ Hill"
+      "An event when prices are reduced",
+      "What might let you sip a milkshake",
+      "The lovely smell of fresh coffee",
+      "A concentrated beam of light",
+      "The organs that let you see",
+      "An animal wandering without an owner",
+      "Droop in the middle under the weight",
+      "Came up or emerged",
+      "NPR headline: The best ____ of 2026, picked by NPR's staff",
+      "Fighting between nations or armies"
     ],
     "hints": [
-      "Allow something to happen.",
-      "Can come from natural rubber trees.",
-      "Also describes numbers divisible by two.",
-      "Held upright with poles and pegs.",
-      "A person deprived of freedom and forced to work.",
-      "Appear to be, without necessarily being.",
-      "Magma once it reaches the surface.",
-      "Past participle of eat.",
-      "A planned happening or gathering.",
-      "Short for maximum."
+      "The shop's discount promotion.",
+      "Also dried stalks used as farm bedding.",
+      "A pleasant scent.",
+      "Used in scanners and some medical procedures.",
+      "You have two of them on your face.",
+      "A lost pet, or one that has gone off course.",
+      "What an old mattress might do.",
+      "Past tense of arise.",
+      "Plural of a pastime or competition.",
+      "The opposite of peace."
     ],
     "sources": [
       {
-        "title": "Public servants who lie must feel the full weight of the law. Parliamentarians can’t exempt themselves | Max Hill",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/07/public-servants-law-bill-accountability-mps-peers",
-        "published": "2026-12-07T06:00:19+00:00",
-        "source": "The Guardian"
+        "title": "The best games of 2026, picked by NPR's staff",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+        "published": "2026-12-09T10:00:00+00:00",
+        "source": "NPR"
       }
     ],
     "title": "In the News",
