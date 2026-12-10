@@ -1,61 +1,67 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
+      "##...",
       "#....",
       ".....",
       ".....",
-      ".....",
-      "#...#"
+      "....#"
     ],
     "answers": [
-      "SALE",
-      "STRAW",
-      "AROMA",
-      "LASER",
-      "EYES",
-      "STRAY",
-      "SAG",
-      "AROSE",
-      "GAMES",
-      "WAR"
+      "GAS",
+      "GATES",
+      "APART",
+      "SALT",
+      "PAPA",
+      "PALE",
+      "FATAL",
+      "FAT",
+      "ALERT",
+      "TEST"
     ],
     "clues": [
-      "An event when prices are reduced",
-      "What might let you sip a milkshake",
-      "The lovely smell of fresh coffee",
-      "A concentrated beam of light",
-      "The organs that let you see",
-      "An animal wandering without an owner",
-      "Droop in the middle under the weight",
-      "Came up or emerged",
-      "NPR headline: The best ____ of 2026, picked by NPR's staff",
-      "Fighting between nations or armies"
+      "The fuel you can't always see",
+      "What guards the entrance to a garden",
+      "Together is the opposite",
+      "A pinch makes a big difference",
+      "A little one's name for Dad",
+      "Looking like you've seen a ghost",
+      "Al Jazeera in the news: Leaving no second chance",
+      "The part trimmed from a steak",
+      "BBC News in the news: Wide awake to danger",
+      "The paper you'd rather not fail"
     ],
     "hints": [
-      "The shop's discount promotion.",
-      "Also dried stalks used as farm bedding.",
-      "A pleasant scent.",
-      "Used in scanners and some medical procedures.",
-      "You have two of them on your face.",
-      "A lost pet, or one that has gone off course.",
-      "What an old mattress might do.",
-      "Past tense of arise.",
-      "Plural of a pastime or competition.",
-      "The opposite of peace."
-    ],
-    "sources": [
-      {
-        "title": "The best games of 2026, picked by NPR's staff",
-        "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
-        "published": "2026-12-09T10:00:00+00:00",
-        "source": "NPR"
-      }
+      "A substance that spreads to fill a container.",
+      "Swinging or sliding barriers.",
+      "Separated by some distance.",
+      "A white seasoning made of sodium chloride.",
+      "An affectionate word for father.",
+      "Light in colour or complexion.",
+      "Causing death.",
+      "The opposite of lean.",
+      "A warning or being watchful.",
+      "An exam or trial."
     ],
     "title": "In the News",
-    "description": "1 verified headline answer built into today’s crossword",
-    "method": "headline-first"
+    "description": "2 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "One killed in drone attack that Colombian president says targeted him",
+        "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+        "published": "2026-12-09T22:26:58+00:00",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-10T01:27:14+00:00",
+        "source": "BBC News"
+      }
+    ]
   }
 }
