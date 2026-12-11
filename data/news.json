@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
@@ -11,55 +11,55 @@
       "....#"
     ],
     "answers": [
-      "GAS",
-      "GATES",
-      "APART",
-      "SALT",
-      "PAPA",
-      "PALE",
-      "FATAL",
-      "FAT",
-      "ALERT",
-      "TEST"
+      "NET",
+      "NAVAL",
+      "EMAIL",
+      "TELL",
+      "GAME",
+      "GIVE",
+      "RIVAL",
+      "RAW",
+      "AVAIL",
+      "WELL"
     ],
     "clues": [
-      "The fuel you can't always see",
-      "What guards the entrance to a garden",
-      "Together is the opposite",
-      "A pinch makes a big difference",
-      "A little one's name for Dad",
-      "Looking like you've seen a ghost",
-      "Al Jazeera in the news: Leaving no second chance",
-      "The part trimmed from a steak",
-      "BBC News in the news: Wide awake to danger",
-      "The paper you'd rather not fail"
+      "A goalkeeper might guard one",
+      "Having to do with the fleet",
+      "A message that skips the postbox",
+      "Don't keep me guessing",
+      "BBC News in the news: Something with rules and a winner",
+      "Hand something over",
+      "The Guardian in the news: The one you want to beat",
+      "The opposite of ready-to-eat steak",
+      "Use to your advantage",
+      "Not sick anymore"
     ],
     "hints": [
-      "A substance that spreads to fill a container.",
-      "Swinging or sliding barriers.",
-      "Separated by some distance.",
-      "A white seasoning made of sodium chloride.",
-      "An affectionate word for father.",
-      "Light in colour or complexion.",
-      "Causing death.",
-      "The opposite of lean.",
-      "A warning or being watchful.",
-      "An exam or trial."
+      "Mesh used for catching things.",
+      "Related to ships and the navy.",
+      "Electronic mail.",
+      "Say or inform.",
+      "A competition or pastime.",
+      "Opposite of take.",
+      "A competitor.",
+      "Not cooked.",
+      "Often follows 'of no ...'.",
+      "In good health; also a water source."
     ],
     "title": "In the News",
     "description": "2 headline-matched clues; a news-first grid was unavailable",
     "method": "matched-existing-fallback",
     "sources": [
       {
-        "title": "One killed in drone attack that Colombian president says targeted him",
-        "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-        "published": "2026-12-09T22:26:58+00:00",
-        "source": "Al Jazeera"
+        "title": "Sad coverage of Eamonn Holmes’s final years should not obscure his talent",
+        "url": "https://www.theguardian.com/media/2026/dec/10/sad-coverage-eamonn-holmess-final-years-talent-tv-uk",
+        "published": "2026-12-10T21:57:51+00:00",
+        "source": "The Guardian"
       },
       {
-        "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-10T01:27:14+00:00",
+        "title": "Will Celtic take Europa League chance after another late winner?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-10T22:11:50+00:00",
         "source": "BBC News"
       }
     ]
