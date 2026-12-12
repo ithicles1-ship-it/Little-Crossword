@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-12",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "#...#",
+      "....#",
+      ".....",
+      ".....",
+      "....."
+    ],
+    "answers": [
+      "MAN",
+      "MINOR",
+      "ANGLE",
+      "NERVE",
+      "LINE",
+      "LAST",
+      "ANGRY",
+      "YES",
+      "SOLVE",
+      "TREES"
+    ],
+    "clues": [
+      "He might be the one of the hour",
+      "Not quite of age",
+      "A fresh way to look at a problem",
+      "What it takes to speak up in a crowd",
+      "An actor shouldn't forget this",
+      "There's no one behind this one",
+      "Al Jazeera in the news: Seeing red",
+      "The little word that gives permission",
+      "Make the mystery stop being a mystery",
+      "What gives a forest its height"
+    ],
+    "hints": [
+      "An adult male person.",
+      "Legally under adult age; also not major.",
+      "It can be measured in degrees.",
+      "Courage; also a body signal carrier.",
+      "A row of text or people.",
+      "Opposite of first.",
+      "Feeling furious.",
+      "Opposite of no.",
+      "Find the answer to a problem.",
+      "Tall plants with woody trunks."
+    ],
+    "title": "In the News",
+    "description": "1 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+        "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+        "published": "2026-12-11T21:57:05+00:00",
+        "source": "Al Jazeera"
+      }
+    ]
+  }
+}

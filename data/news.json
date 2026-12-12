@@ -1,66 +1,60 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "##...",
-      "#....",
+      "#...#",
+      "....#",
       ".....",
       ".....",
-      "....#"
+      "....."
     ],
     "answers": [
-      "NET",
-      "NAVAL",
-      "EMAIL",
-      "TELL",
-      "GAME",
-      "GIVE",
-      "RIVAL",
-      "RAW",
-      "AVAIL",
-      "WELL"
+      "MAN",
+      "MINOR",
+      "ANGLE",
+      "NERVE",
+      "LINE",
+      "LAST",
+      "ANGRY",
+      "YES",
+      "SOLVE",
+      "TREES"
     ],
     "clues": [
-      "A goalkeeper might guard one",
-      "Having to do with the fleet",
-      "A message that skips the postbox",
-      "Don't keep me guessing",
-      "BBC News in the news: Something with rules and a winner",
-      "Hand something over",
-      "The Guardian in the news: The one you want to beat",
-      "The opposite of ready-to-eat steak",
-      "Use to your advantage",
-      "Not sick anymore"
+      "He might be the one of the hour",
+      "Not quite of age",
+      "A fresh way to look at a problem",
+      "What it takes to speak up in a crowd",
+      "An actor shouldn't forget this",
+      "There's no one behind this one",
+      "Al Jazeera in the news: Seeing red",
+      "The little word that gives permission",
+      "Make the mystery stop being a mystery",
+      "What gives a forest its height"
     ],
     "hints": [
-      "Mesh used for catching things.",
-      "Related to ships and the navy.",
-      "Electronic mail.",
-      "Say or inform.",
-      "A competition or pastime.",
-      "Opposite of take.",
-      "A competitor.",
-      "Not cooked.",
-      "Often follows 'of no ...'.",
-      "In good health; also a water source."
+      "An adult male person.",
+      "Legally under adult age; also not major.",
+      "It can be measured in degrees.",
+      "Courage; also a body signal carrier.",
+      "A row of text or people.",
+      "Opposite of first.",
+      "Feeling furious.",
+      "Opposite of no.",
+      "Find the answer to a problem.",
+      "Tall plants with woody trunks."
     ],
     "title": "In the News",
-    "description": "2 headline-matched clues; a news-first grid was unavailable",
+    "description": "1 headline-matched clues; a news-first grid was unavailable",
     "method": "matched-existing-fallback",
     "sources": [
       {
-        "title": "Sad coverage of Eamonn Holmes’s final years should not obscure his talent",
-        "url": "https://www.theguardian.com/media/2026/dec/10/sad-coverage-eamonn-holmess-final-years-talent-tv-uk",
-        "published": "2026-12-10T21:57:51+00:00",
-        "source": "The Guardian"
-      },
-      {
-        "title": "Will Celtic take Europa League chance after another late winner?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-10T22:11:50+00:00",
-        "source": "BBC News"
+        "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+        "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+        "published": "2026-12-11T21:57:05+00:00",
+        "source": "Al Jazeera"
       }
     ]
   }
