@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-13",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "....#",
+      "....#",
+      ".....",
+      ".....",
+      "##..."
+    ],
+    "answers": [
+      "ROAD",
+      "RIFT",
+      "ODOR",
+      "ALOUD",
+      "DELTA",
+      "IDLE",
+      "FOOLS",
+      "SHY",
+      "TRUTH",
+      "DAY"
+    ],
+    "clues": [
+      "Where cars travel between towns",
+      "A serious split between former friends",
+      "A smell, especially an unpleasant one",
+      "Spoken so others can hear",
+      "Greek letter shaped like a triangle",
+      "BBC News headline: Michael Palin 'not sure truce is possible' over John Cleese and Eric ____ feud",
+      "People who act without good judgement",
+      "Quiet around unfamiliar people",
+      "What remains when the lies are gone",
+      "The time between one midnight and the next"
+    ],
+    "hints": [
+      "A route with a surface for vehicles.",
+      "A crack in a relationship.",
+      "American spelling of odour.",
+      "Not silently or just in your head.",
+      "Also a river mouth divided into channels.",
+      "Having nothing to do.",
+      "Plural of a silly person.",
+      "Reserved or timid in company.",
+      "The opposite of a falsehood.",
+      "A full twenty-four hours."
+    ],
+    "sources": [
+      {
+        "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+        "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-13T00:28:39+00:00",
+        "source": "BBC News"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}
