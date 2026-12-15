@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
@@ -11,56 +11,56 @@
       "....#"
     ],
     "answers": [
-      "SAD",
-      "SANTA",
-      "ANGER",
-      "DEED",
-      "LANE",
-      "LACE",
-      "RANGE",
-      "RAY",
-      "ACTED",
-      "YEAR"
+      "HAT",
+      "HORSE",
+      "ARMED",
+      "TEST",
+      "BORE",
+      "BONY",
+      "FORMS",
+      "FOE",
+      "ONSET",
+      "EYED"
     ],
     "clues": [
-      "How a goodbye can feel",
-      "BBC News in the news: A very busy visitor on Christmas Eve",
-      "What a long queue might stir up",
-      "An action worth remembering",
-      "A quieter route between the fields",
-      "Finishing touch for a formal dress",
-      "From the lowest to the highest",
-      "A little line of sunshine",
-      "Played a part, perhaps",
-      "Al Jazeera headline: “Somalia relaunches national airline after 35-_____ absence from the skies”"
+      "A little shelter for your head",
+      "The Guardian in the news: A stable's star resident",
+      "BBC World headline: “At least 13 killed in _____ attack in Colombia, president says”",
+      "The paper you'd rather not fail",
+      "The conversation that makes you yawn",
+      "All angles and no padding",
+      "Shapes that things take",
+      "Someone on the other side",
+      "Right at the beginning",
+      "Gave it a lingering look"
     ],
     "hints": [
-      "Unhappy.",
-      "Father Christmas.",
-      "A strong feeling of irritation.",
-      "Something done, good or bad.",
-      "A narrow road or track.",
-      "Decorative delicate fabric or a shoe fastening.",
-      "The span between extremes.",
-      "A beam of light.",
-      "It's what performers do on stage.",
-      "Period of 365 or 366 days."
+      "A cap or head covering.",
+      "Large animal people ride.",
+      "Equipped with weapons.",
+      "An exam or trial.",
+      "Someone or something dull.",
+      "Having prominent bones.",
+      "Plural of 'shape' or an application sheet.",
+      "An enemy.",
+      "The start of something, often unpleasant.",
+      "Watched closely, in the past tense."
     ],
     "title": "In the News",
     "description": "2 headline-matched clues; a news-first grid was unavailable",
     "method": "matched-existing-fallback",
     "sources": [
       {
-        "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
-        "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-14T00:01:45+00:00",
-        "source": "BBC News"
+        "title": "Six months of work, six minutes of racing: Kempton prepares for King George show",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/festive-cheer-kempton-six-months-relentless-watering-puts-king-george-on-track-horse-racing",
+        "published": "2026-12-14T17:15:02+00:00",
+        "source": "The Guardian"
       },
       {
-        "title": "Somalia relaunches national airline after 35-year absence from the skies",
-        "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
-        "published": "2026-12-13T16:58:28+00:00",
-        "source": "Al Jazeera"
+        "title": "At least 13 killed in armed attack in Colombia, president says",
+        "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-14T18:16:02+00:00",
+        "source": "BBC World"
       }
     ]
   }
