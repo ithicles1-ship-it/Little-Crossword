@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "....#",
+      "....#",
+      ".....",
+      "#....",
+      "#...."
+    ],
+    "answers": [
+      "FARM",
+      "FIG",
+      "ADOPT",
+      "RETRO",
+      "MATER",
+      "IDEA",
+      "GOTTA",
+      "AYE",
+      "PREY",
+      "TORE"
+    ],
+    "clues": [
+      "NPR headline: Tired of bailouts and tariff losses, farmers want a ____ Bill that delivers long term stability",
+      "A sweet, soft fruit with many tiny seeds",
+      "Take a child into your family legally",
+      "Fashion that looks back a few decades",
+      "A very old-fashioned British word for mother",
+      "A thought that suddenly pops into your head",
+      "Informal way to say \"have to\"",
+      "A sailor's word for yes",
+      "What a predator is chasing",
+      "Ripped a page in the past"
+    ],
+    "hints": [
+      "A place with fields and barns.",
+      "Often eaten dried.",
+      "Also choose to follow a policy.",
+      "Old-school in style.",
+      "An upper-class slang term for one's mum.",
+      "An inspiration or suggestion.",
+      "A colloquial expression of obligation.",
+      "A form of agreement heard in Parliament.",
+      "An animal hunted for food.",
+      "Past tense of tear."
+    ],
+    "sources": [
+      {
+        "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+        "published": "2026-12-15T22:06:56+00:00",
+        "source": "NPR"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}
