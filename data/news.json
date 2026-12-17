@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "....#",
-      "....#",
-      ".....",
       "#....",
-      "#...."
+      ".....",
+      ".....",
+      ".....",
+      "#...#"
     ],
     "answers": [
-      "FARM",
-      "FIG",
-      "ADOPT",
-      "RETRO",
-      "MATER",
-      "IDEA",
-      "GOTTA",
-      "AYE",
-      "PREY",
-      "TORE"
+      "SALE",
+      "STRAW",
+      "AROMA",
+      "LASER",
+      "EYES",
+      "STRAY",
+      "SAG",
+      "AROSE",
+      "GAMES",
+      "WAR"
     ],
     "clues": [
-      "NPR headline: Tired of bailouts and tariff losses, farmers want a ____ Bill that delivers long term stability",
-      "A sweet, soft fruit with many tiny seeds",
-      "Take a child into your family legally",
-      "Fashion that looks back a few decades",
-      "A very old-fashioned British word for mother",
-      "A thought that suddenly pops into your head",
-      "Informal way to say \"have to\"",
-      "A sailor's word for yes",
-      "What a predator is chasing",
-      "Ripped a page in the past"
+      "An event when prices are reduced",
+      "What might let you sip a milkshake",
+      "The lovely smell of fresh coffee",
+      "A concentrated beam of light",
+      "The organs that let you see",
+      "An animal wandering without an owner",
+      "Droop in the middle under the weight",
+      "Came up or emerged",
+      "BBC News headline: Young Africans hired to play video ____ for Chinese players",
+      "Fighting between nations or armies"
     ],
     "hints": [
-      "A place with fields and barns.",
-      "Often eaten dried.",
-      "Also choose to follow a policy.",
-      "Old-school in style.",
-      "An upper-class slang term for one's mum.",
-      "An inspiration or suggestion.",
-      "A colloquial expression of obligation.",
-      "A form of agreement heard in Parliament.",
-      "An animal hunted for food.",
-      "Past tense of tear."
+      "The shop's discount promotion.",
+      "Also dried stalks used as farm bedding.",
+      "A pleasant scent.",
+      "Used in scanners and some medical procedures.",
+      "You have two of them on your face.",
+      "A lost pet, or one that has gone off course.",
+      "What an old mattress might do.",
+      "Past tense of arise.",
+      "Plural of a pastime or competition.",
+      "The opposite of peace."
     ],
     "sources": [
       {
-        "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-        "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-        "published": "2026-12-15T22:06:56+00:00",
-        "source": "NPR"
+        "title": "Young Africans hired to play video games for Chinese players",
+        "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-17T01:28:36+00:00",
+        "source": "BBC News"
       }
     ],
     "title": "In the News",
