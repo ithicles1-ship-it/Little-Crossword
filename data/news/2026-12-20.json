@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-20",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "#...#",
+      "....#",
+      ".....",
+      ".....",
+      "....."
+    ],
+    "answers": [
+      "MAN",
+      "MINOR",
+      "ANGLE",
+      "NERVE",
+      "LINE",
+      "LAST",
+      "ANGRY",
+      "YES",
+      "SOLVE",
+      "TREES"
+    ],
+    "clues": [
+      "He might be the one of the hour",
+      "Not quite of age",
+      "A fresh way to look at a problem",
+      "What it takes to speak up in a crowd",
+      "An actor shouldn't forget this",
+      "The Guardian headline: “The _____-minute Christmas house: five fast, easy ways to decorate – from paperchains to cinnamon sticks”",
+      "BBC World in the news: Seeing red",
+      "The little word that gives permission",
+      "Make the mystery stop being a mystery",
+      "The Guardian headline: “How far back in time do you have to go to find an Australia as hot as 2026? Ancient _____ offer clues”"
+    ],
+    "hints": [
+      "An adult male person.",
+      "Legally under adult age; also not major.",
+      "It can be measured in degrees.",
+      "Courage; also a body signal carrier.",
+      "A row of text or people.",
+      "Opposite of first.",
+      "Feeling furious.",
+      "Opposite of no.",
+      "Find the answer to a problem.",
+      "Tall plants with woody trunks."
+    ],
+    "title": "In the News",
+    "description": "3 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+        "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+        "published": "2026-12-19T23:43:01+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "The last-minute Christmas house: five fast, easy ways to decorate – from paperchains to cinnamon sticks",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/last-minute-christmas-decorating-tips-how-to",
+        "published": "2026-12-20T10:00:02+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+        "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-20T00:16:54+00:00",
+        "source": "BBC World"
+      }
+    ]
+  }
+}
