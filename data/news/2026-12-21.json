@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-21",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "....#",
+      "....#",
+      ".....",
+      ".....",
+      "##..."
+    ],
+    "answers": [
+      "ROAD",
+      "RIFT",
+      "ODOR",
+      "ALOUD",
+      "DELTA",
+      "IDLE",
+      "FOOLS",
+      "SHY",
+      "TRUTH",
+      "DAY"
+    ],
+    "clues": [
+      "Where cars travel between towns",
+      "A serious split between former friends",
+      "A smell, especially an unpleasant one",
+      "Spoken so others can hear",
+      "Greek letter shaped like a triangle",
+      "Not in use, like a parked engine",
+      "People who act without good judgement",
+      "Quiet around unfamiliar people",
+      "The Guardian headline: Trump as Jesus, Naruto … and Elvis? The US president’s wildest ____ Social posts of 2026 | Arwa Mahdawi",
+      "The time between one midnight and the next"
+    ],
+    "hints": [
+      "A route with a surface for vehicles.",
+      "A crack in a relationship.",
+      "American spelling of odour.",
+      "Not silently or just in your head.",
+      "Also a river mouth divided into channels.",
+      "Having nothing to do.",
+      "Plural of a silly person.",
+      "Reserved or timid in company.",
+      "The opposite of a falsehood.",
+      "A full twenty-four hours."
+    ],
+    "sources": [
+      {
+        "title": "Trump as Jesus, Naruto … and Elvis? The US president’s wildest Truth Social posts of 2026 | Arwa Mahdawi",
+        "url": "https://www.theguardian.com/global/commentisfree/2026/dec/21/trump-truth-social-posts-2026",
+        "published": "2026-12-21T11:00:33+00:00",
+        "source": "The Guardian"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}
