@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-22",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "##...",
+      "#....",
+      ".....",
+      ".....",
+      "....#"
+    ],
+    "answers": [
+      "FAT",
+      "FATAL",
+      "AVAIL",
+      "TELL",
+      "SAVE",
+      "SEMI",
+      "METAL",
+      "MET",
+      "EMAIL",
+      "TILL"
+    ],
+    "clues": [
+      "The part trimmed from a steak",
+      "Al Jazeera in the news: Leaving no second chance",
+      "Use to your advantage",
+      "BBC News headline: “Iranians _____ of escalating torture and executions”",
+      "What a goalkeeper tries to make",
+      "Only halfway there",
+      "Not wood, glass or plastic",
+      "Came face-to-face",
+      "A message that skips the postbox",
+      "The place where cash changes hands"
+    ],
+    "hints": [
+      "The opposite of lean.",
+      "Causing death.",
+      "Often follows 'of no ...'.",
+      "Say or inform.",
+      "Prevent a goal; also keep for later.",
+      "A prefix for half, or part of a final round.",
+      "Iron and copper belong to this group.",
+      "Past tense of meet.",
+      "Electronic mail.",
+      "Shop cash drawer; or 'until'."
+    ],
+    "title": "In the News",
+    "description": "2 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "Iranians tell of escalating torture and executions",
+        "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-22T06:00:17+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+        "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+        "published": "2026-12-22T09:51:07+00:00",
+        "source": "Al Jazeera"
+      }
+    ]
+  }
+}
