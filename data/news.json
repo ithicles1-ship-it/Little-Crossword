@@ -1,61 +1,67 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
       "##...",
+      "#....",
       ".....",
       ".....",
-      ".....",
-      "...##"
+      "....#"
     ],
     "answers": [
-      "SUN",
-      "SPRAY",
-      "USER",
-      "NEST",
-      "LAPSE",
-      "LACK",
-      "ACHE",
-      "ACRES",
-      "CHART",
-      "KEY"
+      "SAD",
+      "SANTA",
+      "ANGER",
+      "DEED",
+      "LANE",
+      "LACE",
+      "RANGE",
+      "RAY",
+      "ACTED",
+      "YEAR"
     ],
     "clues": [
-      "The star that gives Earth daylight",
-      "Mist from a crashing wave",
-      "Someone operating a computer or app",
-      "A bird's home for its eggs",
-      "A momentary slip in concentration",
-      "Be without enough of something",
-      "A lingering dull pain",
-      "Units used to measure farmland",
-      "A visual way to show rising sales",
-      "Al Jazeera headline: US backs Israel on Hamas: ____ takeaways from Trump-Eisenkot meeting"
+      "How a goodbye can feel",
+      "BBC World headline: “Watch: _____'s many faces and festivities around the world”",
+      "What a long queue might stir up",
+      "An action worth remembering",
+      "A quieter route between the fields",
+      "Finishing touch for a formal dress",
+      "From the lowest to the highest",
+      "A little line of sunshine",
+      "Played a part, perhaps",
+      "BBC News headline: “Why the King's Christmas message is coming from Highgrove this _____”"
     ],
     "hints": [
-      "The centre of our solar system.",
-      "Also a fine jet of paint or perfume.",
-      "A person who uses a service.",
-      "Built out of twigs and other material.",
-      "A temporary failure of memory or judgement.",
-      "An absence or shortage.",
-      "What a sore back might do.",
-      "Plural of a large land-area measure.",
-      "Also a navigator's map.",
-      "Also a computer button."
-    ],
-    "sources": [
-      {
-        "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-        "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-        "published": "2026-12-23T10:06:54+00:00",
-        "source": "Al Jazeera"
-      }
+      "Unhappy.",
+      "Father Christmas.",
+      "A strong feeling of irritation.",
+      "Something done, good or bad.",
+      "A narrow road or track.",
+      "Decorative delicate fabric or a shoe fastening.",
+      "The span between extremes.",
+      "A beam of light.",
+      "It's what performers do on stage.",
+      "Period of 365 or 366 days."
     ],
     "title": "In the News",
-    "description": "1 verified headline answer built into today’s crossword",
-    "method": "headline-first"
+    "description": "2 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "Why the King's Christmas message is coming from Highgrove this year",
+        "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-23T22:00:01+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Watch: Santa's many faces and festivities around the world",
+        "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T02:57:57+00:00",
+        "source": "BBC World"
+      }
+    ]
   }
 }
