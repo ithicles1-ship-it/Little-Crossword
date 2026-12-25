@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-25",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "#....",
+      ".....",
+      ".....",
+      ".....",
+      "#...#"
+    ],
+    "answers": [
+      "SALE",
+      "STRAW",
+      "AROMA",
+      "LASER",
+      "EYES",
+      "STRAY",
+      "SAG",
+      "AROSE",
+      "GAMES",
+      "WAR"
+    ],
+    "clues": [
+      "An event when prices are reduced",
+      "What might let you sip a milkshake",
+      "The lovely smell of fresh coffee",
+      "A concentrated beam of light",
+      "The organs that let you see",
+      "An animal wandering without an owner",
+      "Droop in the middle under the weight",
+      "Came up or emerged",
+      "The Guardian headline: Celebrity Parlour ____ review – Miranda Hart is back … with half an hour of absolute nonsense",
+      "Fighting between nations or armies"
+    ],
+    "hints": [
+      "The shop's discount promotion.",
+      "Also dried stalks used as farm bedding.",
+      "A pleasant scent.",
+      "Used in scanners and some medical procedures.",
+      "You have two of them on your face.",
+      "A lost pet, or one that has gone off course.",
+      "What an old mattress might do.",
+      "Past tense of arise.",
+      "Plural of a pastime or competition.",
+      "The opposite of peace."
+    ],
+    "sources": [
+      {
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published": "2026-12-24T22:00:34+00:00",
+        "source": "The Guardian"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}
