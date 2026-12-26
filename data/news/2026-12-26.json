@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-26",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "##...",
+      "#....",
+      ".....",
+      ".....",
+      "....#"
+    ],
+    "answers": [
+      "GAS",
+      "GATES",
+      "ALICE",
+      "SENT",
+      "TALE",
+      "TALL",
+      "SATIN",
+      "SEE",
+      "ELECT",
+      "ELSE"
+    ],
+    "clues": [
+      "The fuel you can't always see",
+      "Al Jazeera in the news: What guards the entrance to a garden",
+      "A girl who fell down a rabbit hole",
+      "The message is no longer in drafts",
+      "The Guardian headline: “Why the UK property market’s ‘_____ of two halves’ is expected to continue in 2027”",
+      "The one who can reach the top shelf",
+      "A sheen you can feel",
+      "What an optician helps you do",
+      "The Guardian in the news: Put into office by voting",
+      "What other option is there?"
+    ],
+    "hints": [
+      "A substance that spreads to fill a container.",
+      "Swinging or sliding barriers.",
+      "A famous Wonderland heroine.",
+      "Dispatched or mailed.",
+      "A story.",
+      "Of greater than average height.",
+      "Smooth glossy fabric.",
+      "Perceive with your eyes.",
+      "Choose through a ballot.",
+      "Meaning 'other' or 'different'."
+    ],
+    "title": "In the News",
+    "description": "3 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published": "2026-12-25T13:00:53+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+        "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+        "published": "2026-12-26T12:00:22+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "What’s happening along the Sudan-Ethiopia border?",
+        "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+        "published": "2026-12-26T09:48:32+00:00",
+        "source": "Al Jazeera"
+      }
+    ]
+  }
+}
