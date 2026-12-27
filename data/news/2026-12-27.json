@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "##...",
+      "#....",
+      ".....",
+      ".....",
+      "....#"
+    ],
+    "answers": [
+      "NEW",
+      "NAVAL",
+      "ERECT",
+      "WEST",
+      "DARE",
+      "DINE",
+      "WIVES",
+      "WEB",
+      "ENACT",
+      "BELT"
+    ],
+    "clues": [
+      "Still has its packaging on",
+      "BBC News in the news: Having to do with the fleet",
+      "Standing up straight",
+      "Where the sun sets",
+      "A challenge you might regret accepting",
+      "Make an evening of eating",
+      "People married to their husbands",
+      "A spider's masterpiece",
+      "Turn a proposal into law",
+      "Keeps your trousers from falling"
+    ],
+    "hints": [
+      "Not old or previously used.",
+      "Related to ships and the navy.",
+      "Upright; not leaning over.",
+      "One of the four compass directions.",
+      "A bold invitation to take a risk.",
+      "Have dinner.",
+      "Plural of wife.",
+      "A network of silken threads.",
+      "Put a law into effect.",
+      "Worn around the waist."
+    ],
+    "title": "In the News",
+    "description": "1 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+        "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-27T10:29:17+00:00",
+        "source": "BBC News"
+      }
+    ]
+  }
+}
