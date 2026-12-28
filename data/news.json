@@ -1,60 +1,78 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "##...",
-      "#....",
+      "#...#",
+      "....#",
       ".....",
       ".....",
-      "....#"
+      "....."
     ],
     "answers": [
-      "NEW",
-      "NAVAL",
-      "ERECT",
-      "WEST",
-      "DARE",
-      "DINE",
-      "WIVES",
-      "WEB",
-      "ENACT",
-      "BELT"
+      "MAN",
+      "MINOR",
+      "ANGLE",
+      "NERVE",
+      "LINE",
+      "LAST",
+      "ANGRY",
+      "YES",
+      "SOLVE",
+      "TREES"
     ],
     "clues": [
-      "Still has its packaging on",
-      "BBC News in the news: Having to do with the fleet",
-      "Standing up straight",
-      "Where the sun sets",
-      "A challenge you might regret accepting",
-      "Make an evening of eating",
-      "People married to their husbands",
-      "A spider's masterpiece",
-      "Turn a proposal into law",
-      "Keeps your trousers from falling"
+      "He might be the one of the hour",
+      "Not quite of age",
+      "A fresh way to look at a problem",
+      "What it takes to speak up in a crowd",
+      "Al Jazeera headline: “Tribeca Loyal wins _____ honours in the Sydney-Hobart yacht race in Australia”",
+      "The Guardian headline: “…ing more revelatory music than the _____ | Phil Mongredien”",
+      "BBC World in the news: Seeing red",
+      "The little word that gives permission",
+      "The Guardian headline: “‘Young people bring ideas’: how a UK climate and nature service could help _____ Neets crisis”",
+      "What gives a forest its height"
     ],
     "hints": [
-      "Not old or previously used.",
-      "Related to ships and the navy.",
-      "Upright; not leaning over.",
-      "One of the four compass directions.",
-      "A bold invitation to take a risk.",
-      "Have dinner.",
-      "Plural of wife.",
-      "A network of silken threads.",
-      "Put a law into effect.",
-      "Worn around the waist."
+      "An adult male person.",
+      "Legally under adult age; also not major.",
+      "It can be measured in degrees.",
+      "Courage; also a body signal carrier.",
+      "A row of text or people.",
+      "Opposite of first.",
+      "Feeling furious.",
+      "Opposite of no.",
+      "Find the answer to a problem.",
+      "Tall plants with woody trunks."
     ],
     "title": "In the News",
-    "description": "1 headline-matched clues; a news-first grid was unavailable",
+    "description": "4 headline-matched clues; a news-first grid was unavailable",
     "method": "matched-existing-fallback",
     "sources": [
       {
-        "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
-        "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-27T10:29:17+00:00",
-        "source": "BBC News"
+        "title": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
+        "url": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
+        "published": "2026-12-28T13:12:47+00:00",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "The Best Year: In 1979 eras were changing, and each week seemed to bring more revelatory music than the last | Phil Mongredien",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/28/1979-music-eras-revelatory-punk-funk-synth",
+        "published": "2026-12-28T07:00:14+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+        "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-27T09:13:58+00:00",
+        "source": "BBC World"
+      },
+      {
+        "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+        "published": "2026-12-28T12:00:20+00:00",
+        "source": "The Guardian"
       }
     ]
   }
