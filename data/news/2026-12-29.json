@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-29",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "#....",
+      ".....",
+      ".....",
+      "....#",
+      "...##"
+    ],
+    "answers": [
+      "SCAN",
+      "SPREE",
+      "CABAL",
+      "ACID",
+      "NET",
+      "SPACE",
+      "SOLE",
+      "ORBIT",
+      "LEAD",
+      "EEL"
+    ],
+    "clues": [
+      "Look over quickly for a familiar face",
+      "An enthusiastic bout of shopping",
+      "A secretive group plotting together",
+      "A substance with a low pH",
+      "What catches a fish or a football",
+      "The Guardian headline: Burnham should ensure 99% of people live within a mile of free community ____, says thinktank",
+      "The bottom of a shoe or foot",
+      "The path Earth follows around the Sun",
+      "What a detective hopes to follow",
+      "A fish that almost looks like a snake"
+    ],
+    "hints": [
+      "Also what a medical imaging machine can do.",
+      "Often comes after 'shopping'.",
+      "A small clique working behind the scenes.",
+      "Lemon juice is an example.",
+      "A mesh trap or goal backing.",
+      "Also an empty area between objects.",
+      "Also a flat fish.",
+      "A repeating route around a larger body.",
+      "Also the person at the front of a group.",
+      "Long, slender and slippery."
+    ],
+    "sources": [
+      {
+        "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+        "url": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
+        "published": "2026-12-29T05:00:42+00:00",
+        "source": "The Guardian"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}
