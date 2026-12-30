@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-30",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "...##",
+      "....#",
+      ".....",
+      ".....",
+      "....."
+    ],
+    "answers": [
+      "CAR",
+      "CRUSH",
+      "AORTA",
+      "RAGES",
+      "ROAM",
+      "MEET",
+      "URGES",
+      "SLY",
+      "STEEL",
+      "HASTY"
+    ],
+    "clues": [
+      "What you might park on a driveway",
+      "The secret someone you fancy",
+      "The largest artery in your body",
+      "Storms around in a furious temper",
+      "Wander without a fixed destination",
+      "The Guardian headline: ‘It’s ridiculous censorship!’ ____ the people banned by the BBC … for wearing …",
+      "Strongly encourages someone to act",
+      "Clever in a sneaky way",
+      "Material of a modern skyscraper's frame",
+      "Made without enough thought"
+    ],
+    "hints": [
+      "A four-wheeled road vehicle.",
+      "Also means to squash or flatten.",
+      "Carries blood away from the heart.",
+      "Burns or fights angrily, in the third person.",
+      "Explore freely.",
+      "What two friends arrange for a coffee.",
+      "Third-person form of pressing or persuading.",
+      "Cunning and secretive.",
+      "Strong metal made chiefly from iron.",
+      "A hurried decision might be described this way."
+    ],
+    "sources": [
+      {
+        "title": "‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
+        "published": "2026-12-30T10:19:47+00:00",
+        "source": "The Guardian"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}

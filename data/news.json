@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "#....",
-      ".....",
-      ".....",
+      "...##",
       "....#",
-      "...##"
+      ".....",
+      ".....",
+      "....."
     ],
     "answers": [
-      "SCAN",
-      "SPREE",
-      "CABAL",
-      "ACID",
-      "NET",
-      "SPACE",
-      "SOLE",
-      "ORBIT",
-      "LEAD",
-      "EEL"
+      "CAR",
+      "CRUSH",
+      "AORTA",
+      "RAGES",
+      "ROAM",
+      "MEET",
+      "URGES",
+      "SLY",
+      "STEEL",
+      "HASTY"
     ],
     "clues": [
-      "Look over quickly for a familiar face",
-      "An enthusiastic bout of shopping",
-      "A secretive group plotting together",
-      "A substance with a low pH",
-      "What catches a fish or a football",
-      "The Guardian headline: Burnham should ensure 99% of people live within a mile of free community ____, says thinktank",
-      "The bottom of a shoe or foot",
-      "The path Earth follows around the Sun",
-      "What a detective hopes to follow",
-      "A fish that almost looks like a snake"
+      "What you might park on a driveway",
+      "The secret someone you fancy",
+      "The largest artery in your body",
+      "Storms around in a furious temper",
+      "Wander without a fixed destination",
+      "The Guardian headline: ‘It’s ridiculous censorship!’ ____ the people banned by the BBC … for wearing …",
+      "Strongly encourages someone to act",
+      "Clever in a sneaky way",
+      "Material of a modern skyscraper's frame",
+      "Made without enough thought"
     ],
     "hints": [
-      "Also what a medical imaging machine can do.",
-      "Often comes after 'shopping'.",
-      "A small clique working behind the scenes.",
-      "Lemon juice is an example.",
-      "A mesh trap or goal backing.",
-      "Also an empty area between objects.",
-      "Also a flat fish.",
-      "A repeating route around a larger body.",
-      "Also the person at the front of a group.",
-      "Long, slender and slippery."
+      "A four-wheeled road vehicle.",
+      "Also means to squash or flatten.",
+      "Carries blood away from the heart.",
+      "Burns or fights angrily, in the third person.",
+      "Explore freely.",
+      "What two friends arrange for a coffee.",
+      "Third-person form of pressing or persuading.",
+      "Cunning and secretive.",
+      "Strong metal made chiefly from iron.",
+      "A hurried decision might be described this way."
     ],
     "sources": [
       {
-        "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
-        "url": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
-        "published": "2026-12-29T05:00:42+00:00",
+        "title": "‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
+        "published": "2026-12-30T10:19:47+00:00",
         "source": "The Guardian"
       }
     ],
