@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "...##",
+      "#....",
+      "#....",
+      ".....",
       "....#",
-      ".....",
-      ".....",
-      "....."
+      "....#"
     ],
     "answers": [
-      "CAR",
-      "CRUSH",
-      "AORTA",
-      "RAGES",
-      "ROAM",
-      "MEET",
-      "URGES",
-      "SLY",
-      "STEEL",
-      "HASTY"
+      "SEEM",
+      "SLAVE",
+      "EATEN",
+      "EVENT",
+      "MAX",
+      "LAVA",
+      "LATEX",
+      "LET",
+      "EVEN",
+      "TENT"
     ],
     "clues": [
-      "What you might park on a driveway",
-      "The secret someone you fancy",
-      "The largest artery in your body",
-      "Storms around in a furious temper",
-      "Wander without a fixed destination",
-      "The Guardian headline: ‘It’s ridiculous censorship!’ ____ the people banned by the BBC … for wearing …",
-      "Strongly encourages someone to act",
-      "Clever in a sneaky way",
-      "Material of a modern skyscraper's frame",
-      "Made without enough thought"
+      "Give the impression of being something",
+      "Someone held in forced servitude",
+      "Already consumed at dinner",
+      "An occasion worth putting in the diary",
+      "The Guardian headline: From the Azteca to AI: football delivered again in 2026, if only I could remember it | ____ Rushden",
+      "Molten rock flowing from a volcano",
+      "Stretchy material in some medical gloves",
+      "Give permission to go ahead",
+      "Level, without bumps or dips",
+      "Portable shelter on a campsite"
     ],
     "hints": [
-      "A four-wheeled road vehicle.",
-      "Also means to squash or flatten.",
-      "Carries blood away from the heart.",
-      "Burns or fights angrily, in the third person.",
-      "Explore freely.",
-      "What two friends arrange for a coffee.",
-      "Third-person form of pressing or persuading.",
-      "Cunning and secretive.",
-      "Strong metal made chiefly from iron.",
-      "A hurried decision might be described this way."
+      "Appear to be, without necessarily being.",
+      "A person deprived of freedom and forced to work.",
+      "Past participle of eat.",
+      "A planned happening or gathering.",
+      "Short for maximum.",
+      "Magma once it reaches the surface.",
+      "Can come from natural rubber trees.",
+      "Allow something to happen.",
+      "Also describes numbers divisible by two.",
+      "Held upright with poles and pegs."
     ],
     "sources": [
       {
-        "title": "‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges",
-        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
-        "published": "2026-12-30T10:19:47+00:00",
+        "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+        "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+        "published": "2026-12-31T13:38:59+00:00",
         "source": "The Guardian"
       }
     ],

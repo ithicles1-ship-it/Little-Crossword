@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-31",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "#....",
+      "#....",
+      ".....",
+      "....#",
+      "....#"
+    ],
+    "answers": [
+      "SEEM",
+      "SLAVE",
+      "EATEN",
+      "EVENT",
+      "MAX",
+      "LAVA",
+      "LATEX",
+      "LET",
+      "EVEN",
+      "TENT"
+    ],
+    "clues": [
+      "Give the impression of being something",
+      "Someone held in forced servitude",
+      "Already consumed at dinner",
+      "An occasion worth putting in the diary",
+      "The Guardian headline: From the Azteca to AI: football delivered again in 2026, if only I could remember it | ____ Rushden",
+      "Molten rock flowing from a volcano",
+      "Stretchy material in some medical gloves",
+      "Give permission to go ahead",
+      "Level, without bumps or dips",
+      "Portable shelter on a campsite"
+    ],
+    "hints": [
+      "Appear to be, without necessarily being.",
+      "A person deprived of freedom and forced to work.",
+      "Past participle of eat.",
+      "A planned happening or gathering.",
+      "Short for maximum.",
+      "Magma once it reaches the surface.",
+      "Can come from natural rubber trees.",
+      "Allow something to happen.",
+      "Also describes numbers divisible by two.",
+      "Held upright with poles and pegs."
+    ],
+    "sources": [
+      {
+        "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+        "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+        "published": "2026-12-31T13:38:59+00:00",
+        "source": "The Guardian"
+      }
+    ],
+    "title": "In the News",
+    "description": "1 verified headline answer built into today’s crossword",
+    "method": "headline-first"
+  }
+}
