@@ -1,61 +1,73 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
     "shape": [
-      "#....",
+      "##...",
       "#....",
       ".....",
-      "....#",
+      ".....",
       "....#"
     ],
     "answers": [
-      "SEEM",
-      "SLAVE",
-      "EATEN",
-      "EVENT",
-      "MAX",
-      "LAVA",
-      "LATEX",
-      "LET",
-      "EVEN",
-      "TENT"
+      "SAD",
+      "SANTA",
+      "ANGER",
+      "DEED",
+      "LANE",
+      "LACE",
+      "RANGE",
+      "RAY",
+      "ACTED",
+      "YEAR"
     ],
     "clues": [
-      "Give the impression of being something",
-      "Someone held in forced servitude",
-      "Already consumed at dinner",
-      "An occasion worth putting in the diary",
-      "The Guardian headline: From the Azteca to AI: football delivered again in 2026, if only I could remember it | ____ Rushden",
-      "Molten rock flowing from a volcano",
-      "Stretchy material in some medical gloves",
-      "Give permission to go ahead",
-      "Level, without bumps or dips",
-      "Portable shelter on a campsite"
+      "How a goodbye can feel",
+      "BBC News in the news: A very busy visitor on Christmas Eve",
+      "The Guardian headline: “Death of doctor jailed by China for criticising traditional medicine sparks grief and _____”",
+      "An action worth remembering",
+      "A quieter route between the fields",
+      "Finishing touch for a formal dress",
+      "From the lowest to the highest",
+      "A little line of sunshine",
+      "Played a part, perhaps",
+      "Al Jazeera headline: “The new _____ brings new wages, healthcare cuts and tariffs to the US”"
     ],
     "hints": [
-      "Appear to be, without necessarily being.",
-      "A person deprived of freedom and forced to work.",
-      "Past participle of eat.",
-      "A planned happening or gathering.",
-      "Short for maximum.",
-      "Magma once it reaches the surface.",
-      "Can come from natural rubber trees.",
-      "Allow something to happen.",
-      "Also describes numbers divisible by two.",
-      "Held upright with poles and pegs."
-    ],
-    "sources": [
-      {
-        "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-        "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-        "published": "2026-12-31T13:38:59+00:00",
-        "source": "The Guardian"
-      }
+      "Unhappy.",
+      "Father Christmas.",
+      "A strong feeling of irritation.",
+      "Something done, good or bad.",
+      "A narrow road or track.",
+      "Decorative delicate fabric or a shoe fastening.",
+      "The span between extremes.",
+      "A beam of light.",
+      "It's what performers do on stage.",
+      "Period of 365 or 366 days."
     ],
     "title": "In the News",
-    "description": "1 verified headline answer built into today’s crossword",
-    "method": "headline-first"
+    "description": "3 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "'Christmas ruined' after woman's car locked in car park",
+        "url": "https://www.bbc.co.uk/news/articles/c9144xpyk8rjo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T07:26:56+00:00",
+        "source": "BBC News"
+      },
+      {
+        "title": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
+        "url": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
+        "published": "2027-01-01T11:30:16+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
+        "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+        "published": "2027-01-01T13:22:14+00:00",
+        "source": "Al Jazeera"
+      }
+    ]
   }
 }
