@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "kind": "news",
   "publisher": "multi-source-rss",
   "puzzle": {
@@ -11,62 +11,68 @@
       "....#"
     ],
     "answers": [
-      "SAD",
-      "SANTA",
-      "ANGER",
-      "DEED",
-      "LANE",
-      "LACE",
-      "RANGE",
-      "RAY",
-      "ACTED",
-      "YEAR"
+      "FAT",
+      "FATAL",
+      "AVAIL",
+      "TELL",
+      "SAVE",
+      "SEMI",
+      "METAL",
+      "MET",
+      "EMAIL",
+      "TILL"
     ],
     "clues": [
-      "How a goodbye can feel",
-      "BBC News in the news: A very busy visitor on Christmas Eve",
-      "The Guardian headline: “Death of doctor jailed by China for criticising traditional medicine sparks grief and _____”",
-      "An action worth remembering",
-      "A quieter route between the fields",
-      "Finishing touch for a formal dress",
-      "From the lowest to the highest",
-      "A little line of sunshine",
-      "Played a part, perhaps",
-      "Al Jazeera headline: “The new _____ brings new wages, healthcare cuts and tariffs to the US”"
+      "The part trimmed from a steak",
+      "Leaving no second chance",
+      "Use to your advantage",
+      "BBC World headline: “Kashmir villagers _____ BBC they dug for avalanche survivors for days”",
+      "The Guardian headline: “‘These beans are going to _____ us’: how I got soaking and joined the leguminati”",
+      "The Guardian headline: “Luke Littler sets up heavyweight PDC world darts _____-final against Luke Humphries”",
+      "Not wood, glass or plastic",
+      "Came face-to-face",
+      "The Guardian in the news: A message that skips the postbox",
+      "The place where cash changes hands"
     ],
     "hints": [
-      "Unhappy.",
-      "Father Christmas.",
-      "A strong feeling of irritation.",
-      "Something done, good or bad.",
-      "A narrow road or track.",
-      "Decorative delicate fabric or a shoe fastening.",
-      "The span between extremes.",
-      "A beam of light.",
-      "It's what performers do on stage.",
-      "Period of 365 or 366 days."
+      "The opposite of lean.",
+      "Causing death.",
+      "Often follows 'of no ...'.",
+      "Say or inform.",
+      "Prevent a goal; also keep for later.",
+      "A prefix for half, or part of a final round.",
+      "Iron and copper belong to this group.",
+      "Past tense of meet.",
+      "Electronic mail.",
+      "Shop cash drawer; or 'until'."
     ],
     "title": "In the News",
-    "description": "3 headline-matched clues; a news-first grid was unavailable",
+    "description": "4 headline-matched clues; a news-first grid was unavailable",
     "method": "matched-existing-fallback",
     "sources": [
       {
-        "title": "'Christmas ruined' after woman's car locked in car park",
-        "url": "https://www.bbc.co.uk/news/articles/c9144xpyk8rjo?at_medium=RSS&at_campaign=rss",
-        "published": "2027-01-01T07:26:56+00:00",
-        "source": "BBC News"
-      },
-      {
-        "title": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
-        "url": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
-        "published": "2027-01-01T11:30:16+00:00",
+        "title": "‘These beans are going to save us’: how I got soaking and joined the leguminati",
+        "url": "https://www.theguardian.com/environment/2027/jan/02/these-beans-are-going-to-save-us-how-i-got-soaking-and-joined-the-leguminati",
+        "published": "2027-01-02T12:00:49+00:00",
         "source": "The Guardian"
       },
       {
-        "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-        "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-        "published": "2027-01-01T13:22:14+00:00",
-        "source": "Al Jazeera"
+        "title": "Luke Littler sets up heavyweight PDC world darts semi-final against Luke Humphries",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
+        "published": "2027-01-01T23:36:54+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+        "published": "2027-01-01T17:06:05+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T17:37:50+00:00",
+        "source": "BBC World"
       }
     ]
   }

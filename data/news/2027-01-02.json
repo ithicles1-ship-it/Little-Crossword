@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-02",
+  "kind": "news",
+  "publisher": "multi-source-rss",
+  "puzzle": {
+    "shape": [
+      "##...",
+      "#....",
+      ".....",
+      ".....",
+      "....#"
+    ],
+    "answers": [
+      "FAT",
+      "FATAL",
+      "AVAIL",
+      "TELL",
+      "SAVE",
+      "SEMI",
+      "METAL",
+      "MET",
+      "EMAIL",
+      "TILL"
+    ],
+    "clues": [
+      "The part trimmed from a steak",
+      "Leaving no second chance",
+      "Use to your advantage",
+      "BBC World headline: “Kashmir villagers _____ BBC they dug for avalanche survivors for days”",
+      "The Guardian headline: “‘These beans are going to _____ us’: how I got soaking and joined the leguminati”",
+      "The Guardian headline: “Luke Littler sets up heavyweight PDC world darts _____-final against Luke Humphries”",
+      "Not wood, glass or plastic",
+      "Came face-to-face",
+      "The Guardian in the news: A message that skips the postbox",
+      "The place where cash changes hands"
+    ],
+    "hints": [
+      "The opposite of lean.",
+      "Causing death.",
+      "Often follows 'of no ...'.",
+      "Say or inform.",
+      "Prevent a goal; also keep for later.",
+      "A prefix for half, or part of a final round.",
+      "Iron and copper belong to this group.",
+      "Past tense of meet.",
+      "Electronic mail.",
+      "Shop cash drawer; or 'until'."
+    ],
+    "title": "In the News",
+    "description": "4 headline-matched clues; a news-first grid was unavailable",
+    "method": "matched-existing-fallback",
+    "sources": [
+      {
+        "title": "‘These beans are going to save us’: how I got soaking and joined the leguminati",
+        "url": "https://www.theguardian.com/environment/2027/jan/02/these-beans-are-going-to-save-us-how-i-got-soaking-and-joined-the-leguminati",
+        "published": "2027-01-02T12:00:49+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "Luke Littler sets up heavyweight PDC world darts semi-final against Luke Humphries",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
+        "published": "2027-01-01T23:36:54+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+        "published": "2027-01-01T17:06:05+00:00",
+        "source": "The Guardian"
+      },
+      {
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T17:37:50+00:00",
+        "source": "BBC World"
+      }
+    ]
+  }
+}
